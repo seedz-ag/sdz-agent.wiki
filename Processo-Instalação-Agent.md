@@ -1,0 +1,138 @@
+# Instalação Linux
+
+**1.** sudo su <br/>
+**2.** nano install.sh<br/>
+**3.** **Copiar o conteúdo abaixo e colar dentro do install.sh e salvar o arquivo**; <br/> 
+SUPERVISOR_FILE=/etc/supervisor/conf.d/sdz-agent.conf<br/>
+USER=$(/usr/bin/whoami)<br/>
+cd /opt<br/>
+sudo apt-get update <br/>
+sudo apt install -y curl g++ cmake git supervisor unzip<br/>
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash <br/>
+export NVM_DIR="$HOME/.nvm"<br/>
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" <br/>
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"<br/>
+nvm install 12.22.10<br/>
+sudo ln -s $NVM_DIR/versions/node/v12.22.10/bin/npm /usr/bin/npm<br/>
+sudo ln -s $NVM_DIR/versions/node/v12.22.10/bin/node /usr/bin/node<br/>
+npm install --global yarn<br/>
+sudo mkdir sdz-agent<br/>
+sudo chmod 777 sdz-agent<br/>
+git clone https://github.com/seedz-ag/sdz-agent.git sdz-agent<br/>
+sudo mkdir sdz-agent/config/dto<br/>
+sudo mkdir sdz-agent/config/sql<br/>
+sudo chmod 777 sdz-agent/config/sql<br/>
+sudo chmod 777 sdz-agent/config/dto<br/>
+cd sdz-agent<br/>
+yarn<br/>
+sudo chmod a+x ./bin/run<br/>
+sudo cp -R ./node_modules/informixdb/installer/onedb-odbc-driver/lib/cli/libthcli.so /lib<br/>
+sudo cp -R ./node_modules/informixdb/installer/onedb-odbc-driver/lib/esql/libifgl* /lib<br/>
+export INFORMIXDIR=/opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver<br/>
+export LD_LIBRARY_PATH=/opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient_21_3/<br/>
+sudo unzip /opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient-basic-linux.x64-21.3.0.0.0.zip -d /opt/sdz-agent/node_modules/sdz-agent-database-oracle/<br/>
+sudo touch $SUPERVISOR_FILE<br/>
+sudo chmod 777 $SUPERVISOR_FILE<br/>
+sudo echo "[program:sdz-agent]<br/>
+directory=/opt/sdz-agent/<br/>
+command=/opt/sdz-agent/bin/run -S --sqlDays=3<br/>
+user=$USER<br/>
+environment=<br/>
+        INFORMIXDIR=/opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver/ ,<br/>
+    	LD_LIBRARY_PATH=/opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient_21_3/<br/>
+stderr_logfile=/opt/sdz-agent/err.log<br/>
+stdout_logfile=/opt/sdz-agent/out.log" >> $SUPERVISOR_FILE<br/>
+sudo supervisorctl reload<br/>
+./bin/run<br/>
+
+**4**. Dar permissão de leitura e escrita no arquivo install.sh
+   `chmod u+x ./install.sh`<br/>
+**5.** executar
+   `./install.sh`
+
+## **Configuração**
+**1.** Configurar o env <br/>
+    `nano /opt/sdz-agent/.env`
+e configurar os dados abaixo;<br/>
+_CLIENT_ID=<br/>
+CLIENT_SECRET=<br/>
+ISSUER_URL=<br/>
+WS_SERVER_URL=_<br/>
+
+## **Ativação do serviço**
+**1.** Excecutar <br/>
+ _supervisorctl reload_ <br/>
+**2.** Validar se o serviço esta rodando<br/>
+   _cat /opt/sdz-agent/out.log_<br/>
+_cat /opt/sdz-agent/err.log_<br/>
+
+
+# Instalação Docker
+
+**1.** sudo su<br/>
+**2.** Na pasta onde será executada a instancia<br/>
+criar um arquivo `nano docker-compose.yml`<br/>
+**3.** Criar pasta configs<br/>
+`mkdir config`<br/>
+Criar pasta config/DTO<br/>
+`mkdir config/dto`<br/>
+Criar pasta pasta config/SQL<br/>
+`mkdir config/sql`<br/>
+
+**4.** Dar permissão nas pastas
+`chmod 777 -R config`<br/>
+
+**5.** Copiar o conteúdo do link abaixo e colar dentro do docker-compose.yml e salvar o arquivo; <br/>
+**_Manter a indentação original do arquivo_**  <br/>
+https://github.com/seedz-ag/sdz-agent/blob/master/docker-compose.yml<br/>
+
+Dentro do mesmo arquivo configurar;<br/>
+_CLIENT_ID=<br/>
+CLIENT_SECRET=<br/>
+ISSUER_URL=<br/>
+WS_SERVER_URL=_<br/>
+
+**6.** Carregar imagem Docker
+`docker-compose up -d ./`<br/>
+Este comando irá baixar a imagem docker mais atual, instalar e configurar o serviço.  <br/>
+
+**7.** Validar instalação
+ _Validação ambiente Seedz_<br/>
+Verificar se o cliente_Id esta aparecendo na lista de conexões. <br/>
+Executar comando `ls` no index. <br/>
+ 
+_Validação ambiente cliente_<br/>
+`docker ps` pegar o numero do container e depois executar abaixo;<br/>
+`docker exec -it "numero_container" cat out.log`<br/>
+`docker exec -it "numero_container" cat err.log`<br/>
+
+
+# Instalação Windows
+
+**1.** Baixar o pacote no link: <br/>
+https://github.com/seedz-ag/sdz-agent/releases/download/Windows/sdz-agent-setup-1.1.exe<br/>
+
+**2.** Instalar o pacote : <br/>
+`executar o arquivo baixado como adm`<br/>
+
+**3.** Executar o cmd como administrador<br/>
+**4.** Executar `pre.cmd`<br/>
+**5.** Reiniciar o Windows para carregar os pacotes instalados<br/>
+**6.** Executar o `clone.cmd`<br/>
+**7.** Configurar o env `notped.exe .env`;<br/>
+_CLIENT_ID=<br/>
+CLIENT_SECRET=<br/>
+ISSUER_URL=<br/>
+WS_SERVER_URL=_<br/>
+
+**8.** Iniciar o serviço;<br/>
+Abrir o `services.msc` e iniciar o serviço `SDZ-AGENT`<br/>
+
+**9.** Validar instalação<br/>
+ _Validação ambiente Seedz_<br/>
+Verificar se o cliente_Id esta aparecendo na lista de conexões. <br/>
+Executar comando `dir` no index. <br/>
+ 
+_Validação ambiente cliente_<br/>
+Verificar o log na pasta onde o arquivo `.exe` foi instalado e executar `type windows\logs\SDZ-AGENT.log`
+
