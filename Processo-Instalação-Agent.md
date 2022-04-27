@@ -116,17 +116,17 @@ https://github.com/seedz-ag/sdz-agent/releases/download/Windows/sdz-agent-setup-
 `executar o arquivo baixado como adm`<br/>
 
 **3.** Executar o cmd como administrador<br/>
-**4.** Executar `pre.cmd`<br/>
+**4.** Executar `pre.cmd` que está no C://Arquivos e Programas/Seedz/sdz-agent<br/>
 **5.** Reiniciar o Windows para carregar os pacotes instalados<br/>
-**6.** Executar o `clone.cmd`<br/>
-**7.** Configurar o env `notped.exe .env`;<br/>
+**6.** Executar o `clone.cmd` que está no C://Arquivos e Programas/Seedz/sdz-agent<br/>
+**7.** Configurar o env `notped.exe .env` abrir com Notepad;<br/>
 _CLIENT_ID=<br/>
 CLIENT_SECRET=<br/>
 ISSUER_URL=<br/>
 WS_SERVER_URL=_<br/>
 
 **8.** Iniciar o serviço;<br/>
-Abrir o `services.msc` e iniciar o serviço `SDZ-AGENT`<br/>
+Abrir o Executar digitar `services.msc` e iniciar o serviço `SDZ-AGENT`<br/>
 
 **9.** Validar instalação<br/>
  _Validação ambiente Seedz_<br/>
