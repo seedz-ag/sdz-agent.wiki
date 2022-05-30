@@ -36,7 +36,7 @@ sudo touch $SUPERVISOR_FILE<br/>
 sudo chmod 777 $SUPERVISOR_FILE<br/>
 sudo echo "[program:sdz-agent]<br/>
 directory=/opt/sdz-agent/<br/>
-command=sh -c "sleep 60 && /opt/sdz-agent/bin/run -S"<br/>
+command=sh -c 'sleep 60 && /opt/sdz-agent/bin/run -S'<br/>
 autorestart=true<br/>
 startretries=9999<br/>
 user=$USER<br/>
