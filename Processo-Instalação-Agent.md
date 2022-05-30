@@ -23,6 +23,7 @@ sudo mkdir sdz-agent/config/dto<br/>
 sudo mkdir sdz-agent/config/sql<br/>
 sudo chmod 777 sdz-agent/config/sql<br/>
 sudo chmod 777 sdz-agent/config/dto<br/>
+sudo chmod 777 sdz-agent/output<br/>
 cd sdz-agent<br/>
 yarn<br/>
 sudo chmod a+x ./bin/run<br/>
