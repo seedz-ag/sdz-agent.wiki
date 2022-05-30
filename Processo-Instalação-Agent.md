@@ -35,15 +35,15 @@ sudo touch $SUPERVISOR_FILE<br/>
 sudo chmod 777 $SUPERVISOR_FILE<br/>
 sudo echo "[program:sdz-agent]<br/>
 directory=/opt/sdz-agent/<br/>
-command=/opt/sdz-agent/bin/run -S --sqlDays=3<br/>
+command=sh -c "sleep 60 && /opt/sdz-agent/bin/run -S"<br/>
+autorestart=true<br/>
+startretries=9999<br/>
 user=$USER<br/>
 environment=<br/>
         INFORMIXDIR=/opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver/ ,<br/>
     	LD_LIBRARY_PATH=/opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient_21_3/<br/>
 stderr_logfile=/opt/sdz-agent/err.log<br/>
 stdout_logfile=/opt/sdz-agent/out.log" >> $SUPERVISOR_FILE<br/>
-sudo supervisorctl reload<br/>
-./bin/run<br/>
 
 **4**. Dar permissão de leitura e escrita no arquivo install.sh
    `chmod u+x ./install.sh`<br/>
@@ -54,7 +54,7 @@ sudo supervisorctl reload<br/>
 **1.** Configurar o env <br/>
     `nano /opt/sdz-agent/.env`
 e configurar os dados abaixo;<br/>
-_CLIENT_ID=<br/>
+CLIENT_ID=<br/>
 CLIENT_SECRET=<br/>
 ISSUER_URL=<br/>
 WS_SERVER_URL=_<br/>
