@@ -19,10 +19,6 @@ npm install --global yarn<br/>
 sudo mkdir sdz-agent<br/>
 sudo chmod 777 sdz-agent<br/>
 git clone https://github.com/seedz-ag/sdz-agent.git sdz-agent<br/>
-sudo mkdir sdz-agent/config/dto<br/>
-sudo mkdir sdz-agent/config/sql<br/>
-sudo chmod 777 sdz-agent/config/sql<br/>
-sudo chmod 777 sdz-agent/config/dto<br/>
 sudo chmod 777 sdz-agent/output<br/>
 cd sdz-agent<br/>
 yarn<br/>
