@@ -55,10 +55,10 @@ stdout_logfile=/opt/sdz-agent/out.log" >> $SUPERVISOR_FILE<br/>
 **1.** Configurar o env <br/>
     `nano /opt/sdz-agent/.env`
 e configurar os dados abaixo;<br/>
-CLIENT_ID=<br/>
+_CLIENT_ID=<br/>
 CLIENT_SECRET=<br/>
 ISSUER_URL=<br/>
-WS_SERVER_URL=_<br/>
+WS_SERVER_URL=<br/>
 API_URL=_<br/>
 
 ## **Ativação do serviço**
@@ -92,7 +92,8 @@ Dentro do mesmo arquivo configurar;<br/>
 _CLIENT_ID=<br/>
 CLIENT_SECRET=<br/>
 ISSUER_URL=<br/>
-WS_SERVER_URL=_<br/>
+WS_SERVER_URL=<br/>
+API_URL=_<br/>
 
 **6.** Carregar imagem Docker
 `docker-compose up -d ./`<br/>
@@ -125,6 +126,7 @@ https://github.com/seedz-ag/sdz-agent/releases/download/Windows/sdz-agent-setup-
 _CLIENT_ID=<br/>
 CLIENT_SECRET=<br/>
 ISSUER_URL=<br/>
+API_URL=<br/>
 WS_SERVER_URL=_<br/>
 
 **8.** Iniciar o serviço;<br/>
