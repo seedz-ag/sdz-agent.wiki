@@ -59,6 +59,7 @@ CLIENT_ID=<br/>
 CLIENT_SECRET=<br/>
 ISSUER_URL=<br/>
 WS_SERVER_URL=_<br/>
+API_URL=_<br/>
 
 ## **Ativação do serviço**
 **1.** Excecutar <br/>
