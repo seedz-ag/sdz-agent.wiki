@@ -46,7 +46,7 @@ stdout_logfile=/opt/sdz-agent/out.log" >> $SUPERVISOR_FILE<br/>
 **4**. Dar permissão de leitura e escrita no arquivo install.sh
    `chmod u+x ./install.sh`<br/>
 **5.** executar
-   `./install.sh`
+   `./install.sh`<br/>
 **6.** executar
    `source ~/.bashrc`
 
