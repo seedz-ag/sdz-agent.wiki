@@ -48,7 +48,7 @@ stdout_logfile=/opt/sdz-agent/out.log" >> $SUPERVISOR_FILE<br/>
 **5.** executar
    `./install.sh`
 **6.** executar
-   `~/.bashrc`
+   `source ~/.bashrc`
 
 
 ## **Configuração**
