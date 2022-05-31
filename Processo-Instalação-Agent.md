@@ -21,6 +21,7 @@ sudo chmod 777 sdz-agent<br/>
 git clone https://github.com/seedz-ag/sdz-agent.git sdz-agent<br/>
 sudo chmod 777 sdz-agent/output<br/>
 cd sdz-agent<br/>
+sudo cp .env.example .env<br/>
 yarn<br/>
 sudo chmod a+x ./bin/run<br/>
 sudo cp -R ./node_modules/informixdb/installer/onedb-odbc-driver/lib/cli/libthcli.so /lib<br/>
