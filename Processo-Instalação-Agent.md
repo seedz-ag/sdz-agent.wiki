@@ -125,6 +125,17 @@ ISSUER_URL=<br/>
 API_URL=<br/>
 WS_SERVER_URL=_<br/>
 
+# Link Producao
+
+_ISSUER_URL=https://api-prod.seedz.ag/integration/v1<br/>
+API_URL=https://api-prod.seedz.ag/auth/oidc<br/>
+WS_SERVER_URL=wss://api-prod.seedz.ag_<br/>
+
+#link Sandbox
+_ISSUER_URL=https://api-sandbox.seedz.ag/integration/v1<br/>
+API_URL=https://api-sandbox.seedz.ag/auth/oidc<br/>
+WS_SERVER_URL=wss://api-sandbox.seedz.ag_<br/>
+
 **8.** Iniciar o serviço;<br/>
 Abrir o Executar digitar `services.msc` e iniciar o serviço `SDZ-AGENT`<br/>
 
