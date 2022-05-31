@@ -125,13 +125,11 @@ ISSUER_URL=<br/>
 API_URL=<br/>
 WS_SERVER_URL=_<br/>
 
-# Link Producao
-
+Link Producao
 _ISSUER_URL=https://api-prod.seedz.ag/integration/v1<br/>
 API_URL=https://api-prod.seedz.ag/auth/oidc<br/>
 WS_SERVER_URL=wss://api-prod.seedz.ag_<br/>
-
-#link Sandbox
+link Sandbox
 _ISSUER_URL=https://api-sandbox.seedz.ag/integration/v1<br/>
 API_URL=https://api-sandbox.seedz.ag/auth/oidc<br/>
 WS_SERVER_URL=wss://api-sandbox.seedz.ag_<br/>
