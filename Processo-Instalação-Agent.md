@@ -47,6 +47,9 @@ stdout_logfile=/opt/sdz-agent/out.log" >> $SUPERVISOR_FILE<br/>
    `chmod u+x ./install.sh`<br/>
 **5.** executar
    `./install.sh`
+**6.** executar
+   `~/.bashrc`
+
 
 ## **Configuração**
 **1.** Configurar o env <br/>
