@@ -69,9 +69,11 @@ _ISSUER_URL=https://api-sandbox.seedz.ag/integration/v1<br/>
 API_URL=https://api-sandbox.seedz.ag/auth/oidc<br/>
 WS_SERVER_URL=wss://api-sandbox.seedz.ag_<br/>
 ## **Ativação do serviço**
-**1.** Excecutar <br/>
+**1.** Excecutar(validar se esta com credenciais e configs corretas) <br/>
+ ./bin/run --sqlDays=1 <br/>
+**2.** Excecutar <br/>
  _supervisorctl reload_ <br/>
-**2.** Validar se o serviço esta rodando<br/>
+**3.** Validar se o serviço esta rodando<br/>
    _cat /opt/sdz-agent/out.log_<br/>
 _cat /opt/sdz-agent/err.log_<br/>
 
