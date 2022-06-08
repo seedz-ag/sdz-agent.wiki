@@ -68,6 +68,14 @@ link Sandbox <br/>
 _API_URL=https://api-sandbox.seedz.ag/integration/v1<br/>
 ISSUER=https://api-sandbox.seedz.ag/auth/oidc<br/>
 WS_SERVER_URL=wss://api-sandbox.seedz.ag_<br/>
+
+## **INFORMIX**
+**1.** Preencher sqlhosts (substituir as variaveis server host e port)
+sudo nano /opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver/etc/sqlhosts<br/>
+${server} onsoctcp ${host} ${port}<br/>
+exemplo: ol_standard onsoctcp 192.168.0.1 5098
+
+
 ## **Ativação do serviço**
 **1.** Excecutar(validar se esta com credenciais e configs corretas) <br/>
  ./bin/run --sqlDays=1 <br/>
