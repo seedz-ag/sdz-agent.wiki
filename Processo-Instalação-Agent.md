@@ -70,7 +70,7 @@ ISSUER=https://api-sandbox.seedz.ag/auth/oidc<br/>
 WS_SERVER_URL=wss://api-sandbox.seedz.ag_<br/>
 
 ## **INFORMIX**
-**1.** Preencher sqlhosts (substituir as variaveis server host e port)
+**1.** Preencher sqlhosts (substituir as variaveis server host e port)<br/>
 sudo nano /opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver/etc/sqlhosts<br/>
 ${server} onsoctcp ${host} ${port}<br/>
 exemplo: ol_standard onsoctcp 192.168.0.1 5098
