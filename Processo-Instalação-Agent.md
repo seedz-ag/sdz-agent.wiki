@@ -35,7 +35,7 @@ sudo echo "[program:sdz-agent]<br/>
 directory=/opt/sdz-agent/<br/>
 command=sh -c 'sleep 60 && /opt/sdz-agent/bin/run -S'<br/>
 autorestart=true<br/>
-startretries=9999<br/>
+startretries=99999<br/>
 user=$USER<br/>
 environment=<br/>
         INFORMIXDIR=/opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver/ ,<br/>
