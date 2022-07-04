@@ -5,7 +5,7 @@ verificar se esta assim:<br/>
 [program:sdz-agent]<br/>
 directory=/opt/sdz-agent/<br/>
 command=sh -c "sleep 60 && /opt/sdz-agent/bin/run -S"<br/>
-user=rubens<br/>
+user=root<br/>
 environment=<br/>
         INFORMIXDIR=/opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver/ ,
     	LD_LIBRARY_PATH=/opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient_21_3/
