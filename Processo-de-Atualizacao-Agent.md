@@ -12,7 +12,7 @@ environment=<br/>
 stderr_logfile=/opt/sdz-agent/err.log
 stdout_logfile=/opt/sdz-agent/out.log
 autorestart=true<br/>
-startretries=9999<br/>
+startretries=999999<br/>
 
 **4.**  git pull<br/>
 
