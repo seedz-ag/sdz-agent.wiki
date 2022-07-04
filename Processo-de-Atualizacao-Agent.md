@@ -44,7 +44,7 @@ se ainda estiver rodando algum sdz-agent<br/>
  
 **11.**  supervisorctl reload<br/>
  
-**12.**  verificar  se existem e remover config.json e pastas dto e sql (dentro de config/ <br/>
+**12.**  verificar  se existem e remover config.json e pastas dto e sql (dentro de config/) <br/>
 sudo rm /opt/sdz-agent/config/config.json <br/>
 sudo rm -r /opt/sdz-agent/config/dto  <br/>
 sudo rm -r /opt/sdz-agent/config/sql  <br/>
