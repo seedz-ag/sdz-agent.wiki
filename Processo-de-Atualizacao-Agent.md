@@ -1,6 +1,6 @@
 **1.**  sudo su<br/>
 **2.**  supervisorctl stop all<br/>
-**3.**  nano /etc/supervisort/conf.d/sdz-agent.conf<br/>
+**3.**  nano /etc/supervisor/conf.d/sdz-agent.conf<br/>
 verificar se esta assim:<br/>
 [program:sdz-agent]<br/>
 directory=/opt/sdz-agent/<br/>
