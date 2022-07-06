@@ -55,3 +55,9 @@ sudo rm -r /opt/sdz-agent/config/sql  <br/>
  <br/>
  
  *PROCEDIMENTO MEDIANTE RESULTADO DO PASSO ANTERIOR
+
+
+PROCEDIMENTO PARA LIMPAR OS LOGS<br/>
+
+echo '' > /opt/sdz-agent/out.log <br/>
+echo '' > /opt/sdz-agent/err.log <br/>
