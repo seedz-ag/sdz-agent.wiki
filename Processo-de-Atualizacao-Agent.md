@@ -14,7 +14,8 @@ stdout_logfile=/opt/sdz-agent/out.log<br/>
 autorestart=true<br/>
 startretries=999999<br/>
 
-![image](https://user-images.githubusercontent.com/13556738/177647168-da690a87-c137-4970-a403-794675815f8c.png)
+![image](https://user-images.githubusercontent.com/13556738/177647294-ffe426bd-6014-4626-b2a1-ff52dd500ef0.png)
+
 <br/>
 **4.**  git pull<br/>
 
