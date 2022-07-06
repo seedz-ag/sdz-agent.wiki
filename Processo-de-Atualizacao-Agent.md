@@ -8,9 +8,9 @@ command=sh -c "sleep 60 && /opt/sdz-agent/bin/run -S"<br/>
 user=root<br/>
 environment=<br/>
         INFORMIXDIR=/opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver/ ,
-    	LD_LIBRARY_PATH=/opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient_21_3/
-stderr_logfile=/opt/sdz-agent/err.log
-stdout_logfile=/opt/sdz-agent/out.log
+    	LD_LIBRARY_PATH=/opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient_21_3/<br/>
+stderr_logfile=/opt/sdz-agent/err.log<br/>
+stdout_logfile=/opt/sdz-agent/out.log<br/>
 autorestart=true<br/>
 startretries=999999<br/>
 
