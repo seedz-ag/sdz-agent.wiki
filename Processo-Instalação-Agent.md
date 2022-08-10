@@ -135,21 +135,24 @@ https://github.com/seedz-ag/sdz-agent/releases/download/Windows/sdz-agent-setup-
 **2.** Instalar o pacote : <br/>
 `executar o arquivo baixado como adm`<br/>
 
-**3.** Executar o cmd como administrador<br/>
+**3.** Executar o cmd(pront de comando) como administrador e seguir executando os próximos passos por ele<br/>
 **4.** Executar `pre.cmd` que está no C://Arquivos e Programas/Seedz/sdz-agent<br/>
 **5.** Reiniciar o Windows para carregar os pacotes instalados<br/>
 **6.** Executar o `clone.cmd` que está no C://Arquivos e Programas/Seedz/sdz-agent<br/>
-**7.** Configurar o env `notped.exe .env` abrir com Notepad;<br/>
+**7.** Configurar o .env.exemple, abrindo ele com o Notepad e salvando com o nome .env (extensão ENV);<br/>
 _CLIENT_ID=<br/>
 CLIENT_SECRET=<br/>
 ISSUER_URL=<br/>
 API_URL=<br/>
 WS_SERVER_URL=_<br/>
+**8.** Verificar se foi criado a pasta logs no seguinte caminho C:\Program Files (x86)\Seedz\sdz-agent\windows\logs, caso não for criado na instalação, criar a pasta manualmente<br/>
 
-**8.** Iniciar o serviço;<br/>
-Abrir o Executar digitar `services.msc` e iniciar o serviço `SDZ-AGENT`<br/>
+**9.** Iniciar o serviço;<br/>
+ _Abrir o Executar e digitar `services.msc` alterar na aba Recuperação para "Reiniciar o serviço" nos 3 campos e iniciar o serviço `SDZ-AGENT`<br/>
 
-**9.** Validar instalação<br/>
+**10.** Validar instalação<br/>
+Validar instalação executando o `bin\run.cmd` no Prompt de Comando<br/> 
+
  _Validação ambiente Seedz_<br/>
 Verificar se o cliente_Id esta aparecendo na lista de conexões. <br/>
 Executar comando `dir` no index. <br/>
