@@ -131,14 +131,21 @@ _Validação ambiente cliente_<br/>
 
 **1.** Baixar o pacote no link: <br/>
 https://github.com/seedz-ag/sdz-agent/releases/download/Windows/sdz-agent-setup-1.1.exe<br/>
+*Guarde o caminho do path da instalacao.
+<br/>
 
 **2.** Instalar o pacote : <br/>
-`executar o arquivo baixado como adm`<br/>
+`executar o arquivo baixado como adiministrador`<br/>
 
-**3.** Executar o cmd(pront de comando) como administrador e seguir executando os próximos passos por ele<br/>
-**4.** Executar `pre.cmd` que está no C://Arquivos e Programas/Seedz/sdz-agent<br/>
+**3.** Executar o cmd(prompt de comando) como administrador e seguir executando os próximos passos por ele<br/>
+**4.** Executar `pre.cmd` que está no C:\Program Files (x86)\Seedz<br/>
+O path pode variar de acordo com a versao do windows, verifique no primeiro passo onde a pasta Seedz foi criada.
+<br/>
+
 **5.** Reiniciar o Windows para carregar os pacotes instalados<br/>
-**6.** Executar o `clone.cmd` que está no C://Arquivos e Programas/Seedz/sdz-agent<br/>
+**6.** Executar o `clone.cmd` que está no C:\Program Files (x86)\Seedz<br/>
+![image](https://user-images.githubusercontent.com/13556738/184221420-44f1565f-682a-4765-96c6-28bd02b8dc8f.png)<br/>
+
 **7.** Configurar o .env.exemple, abrindo ele com o Notepad e salvando com o nome .env (extensão ENV);<br/>
 _CLIENT_ID=<br/>
 CLIENT_SECRET=<br/>
