@@ -29,7 +29,7 @@ startretries=999999<br/>
  - Instalação com **yarn (arquivo yarn.lock)**: rm -r yarn.lock<br/>
  - Instalação com **npm (arquivo package-lock.json)**: rm -r package-lock.json<br/>
 
-**6.**  npm i --production<br/>
+**6.**  npm i<br/>
 
 verificar novamente .env<br/>
 
