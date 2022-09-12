@@ -28,6 +28,10 @@ startretries=999999<br/>
 **5.**  remover o lock, conforme método de instalação:
  - Instalação com **yarn (arquivo yarn.lock)**: rm -r yarn.lock<br/>
  - Instalação com **npm (arquivo package-lock.json)**: rm -r package-lock.json<br/>
+**
+ limpar vaviaveis de ambiente <br/>
+ export INFORMIXDIR=<br/>
+ export LD_LIBRARY_PATH=<br/>
 
 **6.**  npm i<br/>
 
@@ -54,6 +58,12 @@ sudo rm /opt/sdz-agent/config/config.json <br/>
 sudo rm -r /opt/sdz-agent/config/dto  <br/>
 sudo rm -r /opt/sdz-agent/config/sql  <br/>
  
+**<br/>
+export INFORMIXDIR=/opt/sdz-agent/node_modules/informixdb/installer/onedb-odbc-driver<br/>
+export LD_LIBRARY_PATH=/opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient_21_3/<br/>
+*em caso de instalacao oracle<br/>
+sudo unzip /opt/sdz-agent/node_modules/sdz-agent-database-oracle/instantclient-basic-linux.x64-21.3.0.0.0.zip -d /opt/sdz-agent/node_modules/sdz-agent-database-oracle/<br/>
+
  <br/>
  
  *PROCEDIMENTO MEDIANTE RESULTADO DO PASSO ANTERIOR
