@@ -25,13 +25,13 @@ startretries=999999<br/>
 
 *git pull<br/>
 
-**5.**  remover o lock, conforme método de instalação:
+**5.**  remover o lock e e limpar variaveis de ambiente, conforme método de instalação:
  - Instalação com **yarn (arquivo yarn.lock)**: rm -r yarn.lock<br/>
  - Instalação com **npm (arquivo package-lock.json)**: rm -r package-lock.json<br/>
-**
+** <br/>
  limpar vaviaveis de ambiente <br/>
- export INFORMIXDIR=<br/>
- export LD_LIBRARY_PATH=<br/>
+- export INFORMIXDIR=<br/>
+- export LD_LIBRARY_PATH=<br/>
 
 **6.**  npm i<br/>
 
