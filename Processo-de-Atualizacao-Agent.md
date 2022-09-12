@@ -26,7 +26,7 @@ startretries=999999<br/>
 *git pull<br/>
 
 **5.**  remover o lock, conforme método de instalação:
- - Instalação com **yarm (yarm.lock)**: rm -r yarn.lock<br/>
+ - Instalação com **yarn (yarn.lock)**: rm -r yarn.lock<br/>
  - Instalação com **npm (package-lock.json)**: rm -r package-lock.json<br/>
 
 **6.**  npm i --production<br/>
