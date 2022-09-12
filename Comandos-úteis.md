@@ -1,6 +1,6 @@
 ## Em caso do erro: "node permission denied"
-npm config set user 0
-npm config set unsafe-perm true
+ - npm config set user 0
+ - npm config set unsafe-perm true
 
 
 ## Verificar versão do Agent instalada
