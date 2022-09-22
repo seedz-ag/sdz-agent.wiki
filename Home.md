@@ -7,7 +7,7 @@ O produto é versátil e adaptável ao principais banco de dados;
 * INFORMIX
 * FIREBIRD
 
-Compatível com seguintes ERPs; 
+Integração com os principais ERPs; 
 * TOTVS
 * LINX
 * AGROTITAN
