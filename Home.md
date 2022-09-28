@@ -1,6 +1,6 @@
 O Integrador Seedz(Agent) é a solução da Seedz para realizar integrações de transferências de dados. 
 
-O produto é versátil e adaptável ao principais banco de dados;  
+O produto é versátil e adaptável aos principais banco de dados;  
 * SQLSEVER
 * ORACLE
 * MYSQL
