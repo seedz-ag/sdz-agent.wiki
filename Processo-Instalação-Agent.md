@@ -6,7 +6,7 @@
 SUPERVISOR_FILE=/etc/supervisor/conf.d/sdz-agent.conf<br/>
 USER=$(/usr/bin/whoami)<br/>
 cd /opt<br/>
-sudo sed -i 's/br\.//g' /etc/apt/sources.list
+sudo sed -i 's/br\.//g' /etc/apt/sources.list <br/>
 sudo apt-get update <br/>
 sudo apt install -y curl g++ cmake git supervisor unzip<br/>
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash <br/>
