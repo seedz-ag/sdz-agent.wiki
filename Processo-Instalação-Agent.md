@@ -6,6 +6,7 @@
 SUPERVISOR_FILE=/etc/supervisor/conf.d/sdz-agent.conf<br/>
 USER=$(/usr/bin/whoami)<br/>
 cd /opt<br/>
+sudo sed -i 's/br\.//g' /etc/apt/sources.list
 sudo apt-get update <br/>
 sudo apt install -y curl g++ cmake git supervisor unzip<br/>
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash <br/>
@@ -22,7 +23,8 @@ git clone https://github.com/seedz-ag/sdz-agent.git sdz-agent<br/>
 sudo chmod 777 sdz-agent/output<br/>
 cd sdz-agent<br/>
 sudo cp .env.example .env<br/>
-yarn<br/>
+rm package-lock.json<br/>
+npm i<br/>
 sudo chmod a+x ./bin/run<br/>
 sudo cp -R ./node_modules/informixdb/installer/onedb-odbc-driver/lib/cli/libthcli.so /lib<br/>
 sudo cp -R ./node_modules/informixdb/installer/onedb-odbc-driver/lib/esql/libifgl* /lib<br/>
