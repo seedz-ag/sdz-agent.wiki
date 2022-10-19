@@ -13,6 +13,7 @@
   ```
  - Acrescente os seguintes comandos, logo abaixo do comando ***"cd sdz-agent"***
   ```bash
+  sudo su
   rm -rf node_modules
   git checkout VERSION(ATENÇÃO)
   nano install.sh
