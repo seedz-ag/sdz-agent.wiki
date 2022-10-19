@@ -16,7 +16,8 @@ export NVM_DIR="$HOME/.nvm"<br/>
 nvm install 12.22.10<br/>
 sudo ln -s $NVM_DIR/versions/node/v12.22.10/bin/npm /usr/bin/npm<br/>
 sudo ln -s $NVM_DIR/versions/node/v12.22.10/bin/node /usr/bin/node<br/>
-npm install --global yarn<br/>
+npm config set user 0<br/>
+npm config set unsafe-perm true<br/>
 sudo mkdir sdz-agent<br/>
 sudo chmod 777 sdz-agent<br/>
 git clone https://github.com/seedz-ag/sdz-agent.git sdz-agent<br/>
