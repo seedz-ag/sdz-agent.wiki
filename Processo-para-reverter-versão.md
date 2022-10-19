@@ -37,7 +37,6 @@
   sudo su
   rm -rf node_modules
   git checkout VERSION(ATENÇÃO)
-  nano install.sh
   ```
     ***VERSION(ATENÇÃO):***
     substitua "VERSION" pela versão que deseja retornar. Ex. "git checkout version/1.7.0"
