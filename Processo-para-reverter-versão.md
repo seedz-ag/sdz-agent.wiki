@@ -18,4 +18,4 @@
     ***VERSION(ATENÇÃO):***
     substitua "VERSION" pela versão que deseja retornar. Ex. "git checkout version/1.7.0"
  
- - Execute passos 4 a 6 da instalação novamente.
+ - Execute os passos 4 a 6 da instalação novamente.
