@@ -4,7 +4,7 @@
 
  - Consulte a versão que deseja retornar:
 
-   Lista das versões estao em: https://github.com/seedz-ag/sdz-agent/branches/all?query=version
+   Lista das versões estão em: https://github.com/seedz-ag/sdz-agent/branches/all?query=version
 
  - Acesse o arquivo ***'install.sh'***
   ```bash
@@ -27,7 +27,7 @@
 
  - Consulte a versão que deseja retornar:
 
-   Lista das versões estao em: https://github.com/seedz-ag/sdz-agent/branches/all?query=version
+   Lista das versões estão em: https://github.com/seedz-ag/sdz-agent/branches/all?query=version
 
  - Inicie os passos da Atualização do Agent
 
@@ -46,7 +46,7 @@
 
  - Consulte a versão que deseja retornar:
 
-   Lista das versões estao em: https://github.com/seedz-ag/sdz-agent/branches/all?query=version
+   Lista das versões estão em: https://github.com/seedz-ag/sdz-agent/branches/all?query=version
 
  - abra o cmd (como administrador)
  
@@ -54,7 +54,7 @@
   ```bash
   cd  C:\Program Files (x86)\Seedz\sdz-agent
   git checkout VERSION(ATENÇÃO)
-  del node_modules (responda "s" para remover todo o conteúdo)
+  rmdir s/ node_modules (responda "s" caso apareça solicitação de confirmação)
   del package-lock.json
   npm i
   ```
