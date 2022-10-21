@@ -55,7 +55,7 @@
   cd  C:\Program Files (x86)\Seedz\sdz-agent
   git checkout VERSION(ATENÇÃO)
   del node_modules (responda "s" para remover todo o conteúdo)
-  del package-lock.json (responda "s" para remover todo o conteúdo)
+  del package-lock.json
   npm i
   ```
     ***VERSION(ATENÇÃO):***
