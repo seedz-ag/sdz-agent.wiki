@@ -1,6 +1,6 @@
 ---
 
-## Revertendo versão na Instalação do Agent
+## Revertendo versão na Instalação do Agent (LINUX)
 
  - Consulte a versão que deseja retornar:
 
@@ -23,7 +23,7 @@
 
 ---
 
-## Revertendo versão na Atualização do Agent
+## Revertendo versão na Atualização do Agent (LINUX)
 
  - Consulte a versão que deseja retornar:
 
