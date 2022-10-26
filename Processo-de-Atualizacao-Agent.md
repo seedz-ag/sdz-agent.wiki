@@ -17,6 +17,7 @@ startretries=999999<br/>
 ![image](https://user-images.githubusercontent.com/13556738/177647294-ffe426bd-6014-4626-b2a1-ff52dd500ef0.png)
 
 <br/>
+
 **4.**  git pull<br/>
 
 *em caso de conflito<br/>
