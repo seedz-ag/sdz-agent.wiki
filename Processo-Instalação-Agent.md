@@ -8,7 +8,7 @@ USER=$(/usr/bin/whoami)<br/>
 cd /opt<br/>
 sudo sed -i 's/br\.//g' /etc/apt/sources.list <br/>
 sudo apt-get update <br/>
-sudo apt install -y curl g++ cmake git supervisor unzip<br/>
+sudo apt install -y curl g++ cmake git supervisor unzip libodbc1<br/>
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash <br/>
 export NVM_DIR="$HOME/.nvm"<br/>
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" <br/>
