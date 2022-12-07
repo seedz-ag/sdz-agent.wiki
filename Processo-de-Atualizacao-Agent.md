@@ -1,4 +1,5 @@
 **1.**  sudo su<br/>
+**1.1** sudo apt install libodbc1<br/>
 **2.**  supervisorctl stop all<br/>
 **3.**  nano /etc/supervisor/conf.d/sdz-agent.conf<br/>
 verificar se esta assim:<br/>
