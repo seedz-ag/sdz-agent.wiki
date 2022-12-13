@@ -116,7 +116,7 @@ WS_SERVER_URL=<br/>
 API_URL=_<br/>
 
 **6.** Carregar imagem Docker
-`docker-compose up -d ./`<br/>
+`docker-compose up -d`<br/>
 Este comando irá baixar a imagem docker mais atual, instalar e configurar o serviço.  <br/>
 
 **7.** Validar instalação
