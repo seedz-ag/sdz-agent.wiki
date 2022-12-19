@@ -94,17 +94,7 @@ _cat /opt/sdz-agent/err.log_<br/>
 **1.** sudo su<br/>
 **2.** Na pasta onde será executada a instancia<br/>
 criar um arquivo `nano docker-compose.yml`<br/>
-**3.** Criar pasta configs<br/>
-`mkdir config`<br/>
-Criar pasta config/DTO<br/>
-`mkdir config/dto`<br/>
-Criar pasta pasta config/SQL<br/>
-`mkdir config/sql`<br/>
-
-**4.** Dar permissão nas pastas
-`chmod 777 -R config`<br/>
-
-**5.** Copiar o conteúdo do link abaixo e colar dentro do docker-compose.yml e salvar o arquivo; <br/>
+**3.** Copiar o conteúdo do link abaixo e colar dentro do docker-compose.yml e salvar o arquivo; <br/>
 **_Manter a indentação original do arquivo_**  <br/>
 https://github.com/seedz-ag/sdz-agent/blob/master/docker-compose.yml<br/>
 
@@ -115,11 +105,11 @@ ISSUER_URL=<br/>
 WS_SERVER_URL=<br/>
 API_URL=_<br/>
 
-**6.** Carregar imagem Docker
+**4.** Carregar imagem Docker
 `docker-compose up -d`<br/>
 Este comando irá baixar a imagem docker mais atual, instalar e configurar o serviço.  <br/>
 
-**7.** Validar instalação
+**5.** Validar instalação
  _Validação ambiente Seedz_<br/>
 Verificar se o cliente_Id esta aparecendo na lista de conexões. <br/>
 Executar comando `ls` no index. <br/>
