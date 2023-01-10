@@ -158,5 +158,8 @@ Verificar se o cliente_Id esta aparecendo na lista de conexões. <br/>
 Executar comando `dir` no index. <br/>
  
 _Validação ambiente cliente_<br/>
-Verificar o log na pasta onde o arquivo `.exe` foi instalado e executar `type windows\logs\SDZ-AGENT.log`
+Verificar o log na pasta onde o arquivo `.exe` foi instalado e executar `type windows\logs\SDZ-AGENT.log`<br/>
 
+
+_Compatibilidade Database_<br/>
+DBMAKER - Homologado apenas para instalacao em maquinas com windows server.<br/>
