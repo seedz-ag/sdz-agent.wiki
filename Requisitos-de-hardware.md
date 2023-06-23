@@ -1,11 +1,11 @@
 Requisitos de hardware Agent Seedz:<br>
 **Servidor Linux**
 
- - [x] Servidor UBUNTU 20.04 lts dual core, com 4gb RAM 20gb HD com acesso a internet
+ - [x] Servidor UBUNTU 20.04 lts com processador dual core, 4gb RAM, 20gb HD e acesso a internet
 
 **Servidor Windows**
 
- - [x] Windows Server 2016 ou 2019 dual core, com 4gb RAM e 50gb de HD com acesso a internet
+ - [x] Windows Server 2016 ou 2019 com processador dual core, 4gb RAM, 50gb de HD e acesso a internet
 
 **Integrador Docker**
 
