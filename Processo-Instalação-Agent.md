@@ -123,7 +123,7 @@ _Validação ambiente cliente_<br/>
 # Instalação Windows
 
 **1.** Baixar o pacote no link: <br/>
-https://github.com/seedz-ag/sdz-agent/releases/download/Windows/sdz-agent-setup-1.1.exe<br/>
+https://github.com/seedz-ag/sdz-agent/releases/download/Windows-1.2/sdz-agent-setup.exe<br/>
 *Guarde o caminho do path da instalacao.
 <br/>
 
