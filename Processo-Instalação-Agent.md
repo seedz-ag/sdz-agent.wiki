@@ -69,7 +69,7 @@ ISSUER_URL=https://api-prod.seedz.ag/auth/oidc<br/>
 WS_SERVER_URL=wss://api-prod.seedz.ag_<br/>
 link Sandbox <br/>
 _API_URL=https://api-sandbox.seedz.ag/integration/v1<br/>
-ISSUER=https://api-sandbox.seedz.ag/auth/oidc<br/>
+ISSUER_URL=https://api-sandbox.seedz.ag/auth/oidc<br/>
 WS_SERVER_URL=wss://api-sandbox.seedz.ag_<br/>
 
 ## **INFORMIX**
